@@ -17,6 +17,7 @@ public partial class MainWindow : Window
     private readonly (string Name, IPowSolver Solver)[] _implementations =
     [
         ("Baseline", new PowSolver()),
+         ("My Parallel", new MyParallelPowSolver()),
         // here you can add your solver
     ];
     private readonly TaskRow[] _rows = Enumerable.Range(0, TaskCount).Select(id => new TaskRow(id)).ToArray();
